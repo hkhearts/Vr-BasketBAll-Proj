@@ -1,0 +1,1167 @@
+Using pre-set license
+Built from '6000.0/staging' branch; Version is '6000.0.32f1 (b2e806cf271c) revision 11724806'; Using compiler version '193933523'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) 64bit Professional' Language: 'en' Physical Memory: 32473 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 1
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.0.32f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker0
+-projectPath
+D:/ar new/Vr BasketBAll Proj
+-logFile
+Logs/AssetImportWorker0.log
+-srvPort
+51249
+-job-worker-count
+13
+-background-job-worker-count
+8
+-gc-helper-count
+1
+Successfully changed project path to: D:/ar new/Vr BasketBAll Proj
+D:/ar new/Vr BasketBAll Proj
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [27916]  Target information:
+
+Player connection [27916]  * "[IP] 172.16.65.140 [Port] 0 [Flags] 2 [Guid] 314458264 [EditorId] 314458264 [Version] 1048832 [Id] WindowsEditor(7,hp) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [27916] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [27916] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 13
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 0.94 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 6000.0.32f1 (b2e806cf271c)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.0.32f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/ar new/Vr BasketBAll Proj/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 3060 (ID=0x2504)
+    Vendor:   NVIDIA
+    VRAM:     12115 MB
+    Driver:   32.0.15.7628
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.0.32f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.0.32f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.0.32f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56036
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.0.32f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.0.32f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.0.32f1/Editor/Data/PlaybackEngines/MetroSupport/UnityEditor.UWP.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.0.32f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
+Registered in 0.004909 seconds.
+- Loaded All Assemblies, in  0.275 seconds
+Native extension for Android target not found
+Android Extension - Scanning For ADB Devices 172 ms
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.400 seconds
+Domain Reload Profiling: 674ms
+	BeginReloadAssembly (95ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (24ms)
+	RebuildNativeTypeToScriptingClass (7ms)
+	initialDomainReloadingComplete (36ms)
+	LoadAllAssembliesAndSetupDomain (112ms)
+		LoadAssemblies (93ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (108ms)
+			TypeCache.Refresh (107ms)
+				TypeCache.ScanAssembly (98ms)
+			BuildScriptInfoCaches (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (400ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (376ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (232ms)
+			SetLoadedEditorAssemblies (2ms)
+			BeforeProcessingInitializeOnLoad (31ms)
+			ProcessInitializeOnLoadAttributes (74ms)
+			ProcessInitializeOnLoadMethodAttributes (37ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.452 seconds
+Refreshing native plugins compatible for Editor in 0.48 ms, found 3 plugins.
+Native extension for Android target not found
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.371 seconds
+Domain Reload Profiling: 822ms
+	BeginReloadAssembly (113ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (3ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (20ms)
+	RebuildCommonClasses (24ms)
+	RebuildNativeTypeToScriptingClass (7ms)
+	initialDomainReloadingComplete (27ms)
+	LoadAllAssembliesAndSetupDomain (280ms)
+		LoadAssemblies (210ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (139ms)
+			TypeCache.Refresh (109ms)
+				TypeCache.ScanAssembly (99ms)
+			BuildScriptInfoCaches (25ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (371ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (297ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (9ms)
+			SetLoadedEditorAssemblies (2ms)
+			BeforeProcessingInitializeOnLoad (49ms)
+			ProcessInitializeOnLoadAttributes (218ms)
+			ProcessInitializeOnLoadMethodAttributes (16ms)
+			AfterProcessingInitializeOnLoad (3ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (5ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Refreshing native plugins compatible for Editor in 1.15 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 8 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 3845 unused Assets / (1.0 MB). Loaded Objects now: 4334.
+Memory consumption went from 84.5 MB to 83.5 MB.
+Total: 6.285100 ms (FindLiveObjects: 0.477400 ms CreateObjectMapping: 0.270300 ms MarkObjects: 4.520300 ms  DeleteObjects: 1.015600 ms)
+
+========================================================================
+Received Import Request.
+  Time since last request: 258664.253302 seconds.
+  path: Assets/Models/New Material.mat
+  artifactKey: Guid(ef0f97b0ecaa16d43aa078f1b928db6c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Models/New Material.mat using Guid(ef0f97b0ecaa16d43aa078f1b928db6c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '100d280af2ce7322ee8900ee5f3a07d0') in 0.0853941 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 144.984188 seconds.
+  path: Assets/Materials
+  artifactKey: Guid(f2d521209a286584e9fdbb8e843ed0c1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials using Guid(f2d521209a286584e9fdbb8e843ed0c1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '9cea16ab76c0e8429f64d78f7ea6b7fc') in 0.0004603 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 5.103337 seconds.
+  path: Assets/Materials/red.mat
+  artifactKey: Guid(21162e6947019594f95be5d5534a0dc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/red.mat using Guid(21162e6947019594f95be5d5534a0dc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'f2babf1e9008d9d3cbeee5e371897cae') in 0.0195763 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 7.687988 seconds.
+  path: Assets/Materials/Blue.mat
+  artifactKey: Guid(acea935a2a6dca84d8075a210c26c1f2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Blue.mat using Guid(acea935a2a6dca84d8075a210c26c1f2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8bfbbc0f5524a5df96ce3e1a17b99815') in 0.0211247 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 101.210468 seconds.
+  path: Assets/Materials/New Folder
+  artifactKey: Guid(2bacf0f91f06dff4cbbf810a3e1cfcdc) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/New Folder using Guid(2bacf0f91f06dff4cbbf810a3e1cfcdc) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ef2c55313d32272cc360027b439e125d') in 0.000465 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 8.560665 seconds.
+  path: Assets/Materials/post.mat
+  artifactKey: Guid(294cca89d6809df43a21f9291244ce15) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/post.mat using Guid(294cca89d6809df43a21f9291244ce15) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a8c30ed519ae7fcf112415cbcea95437') in 0.0122285 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 219.396346 seconds.
+  path: Assets/Materials/Blue.mat
+  artifactKey: Guid(acea935a2a6dca84d8075a210c26c1f2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/Blue.mat using Guid(acea935a2a6dca84d8075a210c26c1f2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '87aa8f673e71c7e98a7a978a08bdf03a') in 0.0257339 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000109 seconds.
+  path: Assets/Materials/red.mat
+  artifactKey: Guid(21162e6947019594f95be5d5534a0dc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Materials/red.mat using Guid(21162e6947019594f95be5d5534a0dc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '0ea316bbf12d43c29f1a17d9289d01a3') in 0.0106234 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 15.044183 seconds.
+  path: Assets/Sky Boxes
+  artifactKey: Guid(d966e2c4bf4077049af0fb76df55ec59) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sky Boxes using Guid(d966e2c4bf4077049af0fb76df55ec59) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '4527ac895d02c4afbd2b89c0f18cc0fd') in 0.0003617 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 17.541136 seconds.
+  path: Assets/Sky Boxes/Custoumizable SkyBox
+  artifactKey: Guid(2f351c4f581de0d47bb78a6738e13703) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sky Boxes/Custoumizable SkyBox using Guid(2f351c4f581de0d47bb78a6738e13703) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '67bc4dfc91c56b669c351cf45ed24a65') in 0.0003251 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.406 seconds
+Refreshing native plugins compatible for Editor in 0.70 ms, found 3 plugins.
+Native extension for Android target not found
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.333 seconds
+Domain Reload Profiling: 739ms
+	BeginReloadAssembly (137ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (3ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (31ms)
+	RebuildCommonClasses (22ms)
+	RebuildNativeTypeToScriptingClass (7ms)
+	initialDomainReloadingComplete (18ms)
+	LoadAllAssembliesAndSetupDomain (222ms)
+		LoadAssemblies (197ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (95ms)
+			TypeCache.Refresh (6ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (83ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (333ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (263ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (7ms)
+			SetLoadedEditorAssemblies (2ms)
+			BeforeProcessingInitializeOnLoad (47ms)
+			ProcessInitializeOnLoadAttributes (189ms)
+			ProcessInitializeOnLoadMethodAttributes (13ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (5ms)
+Refreshing native plugins compatible for Editor in 1.17 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 3845 unused Assets / (0.7 MB). Loaded Objects now: 4380.
+Memory consumption went from 88.9 MB to 88.2 MB.
+Total: 6.291600 ms (FindLiveObjects: 0.449000 ms CreateObjectMapping: 0.315600 ms MarkObjects: 4.796800 ms  DeleteObjects: 0.728500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 58.819356 seconds.
+  path: Assets/Customizable Skybox
+  artifactKey: Guid(ecdff93a24e93684aa280c7e70df7b00) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Customizable Skybox using Guid(ecdff93a24e93684aa280c7e70df7b00) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7a26116d4e938344a250ddbd3059db43') in 0.001648 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 4.651594 seconds.
+  path: Assets/Free HDR Skyboxes Pack
+  artifactKey: Guid(19b66fab5c06d704e93fcc0243231c41) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Free HDR Skyboxes Pack using Guid(19b66fab5c06d704e93fcc0243231c41) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '286b2fe9ac82581e646b819595cbb0dd') in 0.0004177 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 8.853121 seconds.
+  path: Assets/Sky Boxes/Sky Boxed
+  artifactKey: Guid(2f351c4f581de0d47bb78a6738e13703) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sky Boxes/Sky Boxed using Guid(2f351c4f581de0d47bb78a6738e13703) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c501d9cb03792937213f5dde017ac611') in 0.0003606 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.393 seconds
+Refreshing native plugins compatible for Editor in 0.52 ms, found 3 plugins.
+Native extension for Android target not found
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.381 seconds
+Domain Reload Profiling: 774ms
+	BeginReloadAssembly (126ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (3ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (27ms)
+	RebuildCommonClasses (22ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (17ms)
+	LoadAllAssembliesAndSetupDomain (219ms)
+		LoadAssemblies (193ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (97ms)
+			TypeCache.Refresh (7ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (84ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (381ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (301ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (9ms)
+			SetLoadedEditorAssemblies (2ms)
+			BeforeProcessingInitializeOnLoad (59ms)
+			ProcessInitializeOnLoadAttributes (215ms)
+			ProcessInitializeOnLoadMethodAttributes (13ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (5ms)
+Refreshing native plugins compatible for Editor in 0.74 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 3845 unused Assets / (0.5 MB). Loaded Objects now: 4381.
+Memory consumption went from 88.9 MB to 88.3 MB.
+Total: 5.642700 ms (FindLiveObjects: 0.531300 ms CreateObjectMapping: 0.158900 ms MarkObjects: 4.280400 ms  DeleteObjects: 0.670900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  0.450 seconds
+Refreshing native plugins compatible for Editor in 0.68 ms, found 3 plugins.
+Native extension for Android target not found
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.329 seconds
+Domain Reload Profiling: 779ms
+	BeginReloadAssembly (129ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (4ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (26ms)
+	RebuildCommonClasses (22ms)
+	RebuildNativeTypeToScriptingClass (7ms)
+	initialDomainReloadingComplete (17ms)
+	LoadAllAssembliesAndSetupDomain (274ms)
+		LoadAssemblies (212ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (134ms)
+			TypeCache.Refresh (64ms)
+				TypeCache.ScanAssembly (54ms)
+			BuildScriptInfoCaches (65ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (329ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (258ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (8ms)
+			SetLoadedEditorAssemblies (2ms)
+			BeforeProcessingInitializeOnLoad (51ms)
+			ProcessInitializeOnLoadAttributes (178ms)
+			ProcessInitializeOnLoadMethodAttributes (15ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (5ms)
+Refreshing native plugins compatible for Editor in 0.75 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 1 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 3869 unused Assets / (1.0 MB). Loaded Objects now: 4402.
+Memory consumption went from 89.3 MB to 88.2 MB.
+Total: 5.677800 ms (FindLiveObjects: 0.369800 ms CreateObjectMapping: 0.216200 ms MarkObjects: 4.040100 ms  DeleteObjects: 1.050200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  0.418 seconds
+Refreshing native plugins compatible for Editor in 1.11 ms, found 3 plugins.
+Native extension for Android target not found
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.337 seconds
+Domain Reload Profiling: 755ms
+	BeginReloadAssembly (125ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (4ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (26ms)
+	RebuildCommonClasses (22ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (20ms)
+	LoadAllAssembliesAndSetupDomain (243ms)
+		LoadAssemblies (207ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (104ms)
+			TypeCache.Refresh (9ms)
+				TypeCache.ScanAssembly (2ms)
+			BuildScriptInfoCaches (89ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (338ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (265ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (8ms)
+			SetLoadedEditorAssemblies (2ms)
+			BeforeProcessingInitializeOnLoad (46ms)
+			ProcessInitializeOnLoadAttributes (191ms)
+			ProcessInitializeOnLoadMethodAttributes (14ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (5ms)
+Refreshing native plugins compatible for Editor in 0.77 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 3952 unused Assets / (1.0 MB). Loaded Objects now: 4484.
+Memory consumption went from 90.4 MB to 89.4 MB.
+Total: 5.120700 ms (FindLiveObjects: 0.324600 ms CreateObjectMapping: 0.179400 ms MarkObjects: 3.367900 ms  DeleteObjects: 1.247700 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  0.406 seconds
+Refreshing native plugins compatible for Editor in 0.68 ms, found 3 plugins.
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Native extension for Android target not found
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.331 seconds
+Domain Reload Profiling: 737ms
+	BeginReloadAssembly (125ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (3ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (25ms)
+	RebuildCommonClasses (22ms)
+	RebuildNativeTypeToScriptingClass (7ms)
+	initialDomainReloadingComplete (17ms)
+	LoadAllAssembliesAndSetupDomain (234ms)
+		LoadAssemblies (204ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (100ms)
+			TypeCache.Refresh (7ms)
+				TypeCache.ScanAssembly (0ms)
+			BuildScriptInfoCaches (86ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (331ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (259ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (8ms)
+			SetLoadedEditorAssemblies (2ms)
+			BeforeProcessingInitializeOnLoad (46ms)
+			ProcessInitializeOnLoadAttributes (185ms)
+			ProcessInitializeOnLoadMethodAttributes (14ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (5ms)
+Refreshing native plugins compatible for Editor in 0.76 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 17 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 4000 unused Assets / (1.6 MB). Loaded Objects now: 4519.
+Memory consumption went from 94.8 MB to 93.1 MB.
+Total: 5.318900 ms (FindLiveObjects: 0.349700 ms CreateObjectMapping: 0.202800 ms MarkObjects: 3.470100 ms  DeleteObjects: 1.295500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 158.546075 seconds.
+  path: Assets/Scenes/The Game.unity
+  artifactKey: Guid(9fc0d4010bbf28b4594072e72b8655ab) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/The Game.unity using Guid(9fc0d4010bbf28b4594072e72b8655ab) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '84d42bbb9d2b794bd29d7c6df0e696a0') in 0.0026455 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 7.587651 seconds.
+  path: Assets/Blockade Labs SDK
+  artifactKey: Guid(2bce5386063292743afc709699c6b0de) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockade Labs SDK using Guid(2bce5386063292743afc709699c6b0de) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ba0bee335b448411a2e4670866eb8c57') in 0.0003843 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 2.359417 seconds.
+  path: Assets/BlockadeLabs-SDK-Unity
+  artifactKey: Guid(dbe4e8ba2ce6380429f707ab92c1d613) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/BlockadeLabs-SDK-Unity using Guid(dbe4e8ba2ce6380429f707ab92c1d613) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ae47068418b44c86d225e9c2e7bb4b07') in 0.0003386 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.059370 seconds.
+  path: Assets/BlockadeLabs-SDK-Unity/BlockadeLabsSDK.Runtime.asmdef
+  artifactKey: Guid(88fee50dfbdd74f41bb80686af654b7f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/BlockadeLabs-SDK-Unity/BlockadeLabsSDK.Runtime.asmdef using Guid(88fee50dfbdd74f41bb80686af654b7f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'b8d60cb9b34bee9db4b73df4e5bf8c27') in 0.0003849 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000248 seconds.
+  path: Assets/BlockadeLabs-SDK-Unity/Settings.asset
+  artifactKey: Guid(bb545e472ea14b640936128e690be415) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/BlockadeLabs-SDK-Unity/Settings.asset using Guid(bb545e472ea14b640936128e690be415) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'beceb4b907a788c5a6d35fd11fb0900a') in 0.0128656 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 18.706624 seconds.
+  path: Assets/Blockade Lab
+  artifactKey: Guid(71e9dc9ec68bd404b9437da5d0d4a120) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Blockade Lab using Guid(71e9dc9ec68bd404b9437da5d0d4a120) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c4617ab6112f8debcecf053dc2b97c1a') in 0.000538 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Prepare
+Assembly with name 'BlockadeLabsSDK.Tests' already exists (Assets/Blockade Lab/BlockadeLabs-SDK-Unity/Tests/BlockadeLabsSDK.Tests.asmdef)
+Assembly with name 'BlockadeLabsSDK.Tests' already exists (Assets/BlockadeLabs-SDK-Unity/Tests/BlockadeLabsSDK.Tests.asmdef)
+Assembly with name 'BlockadeLabsSDK.Editor' already exists (Assets/BlockadeLabs-SDK-Unity/Editor/BlockadeLabsSDK.Editor.asmdef)
+Assembly with name 'BlockadeLabsSDK.Editor' already exists (Assets/Blockade Lab/BlockadeLabs-SDK-Unity/Editor/BlockadeLabsSDK.Editor.asmdef)
+Assembly with name 'BlockadeLabsSDK.Runtime' already exists (Assets/BlockadeLabs-SDK-Unity/BlockadeLabsSDK.Runtime.asmdef)
+Assembly with name 'BlockadeLabsSDK.Runtime' already exists (Assets/Blockade Lab/BlockadeLabs-SDK-Unity/BlockadeLabsSDK.Runtime.asmdef)
+Assembly with name 'BlockadeLabsSDK.Tests' already exists (Assets/Blockade Lab/BlockadeLabs-SDK-Unity/Tests/BlockadeLabsSDK.Tests.asmdef)
+Assembly with name 'BlockadeLabsSDK.Tests' already exists (Assets/BlockadeLabs-SDK-Unity/Tests/BlockadeLabsSDK.Tests.asmdef)
+Assembly with name 'BlockadeLabsSDK.Editor' already exists (Assets/BlockadeLabs-SDK-Unity/Editor/BlockadeLabsSDK.Editor.asmdef)
+Assembly with name 'BlockadeLabsSDK.Editor' already exists (Assets/Blockade Lab/BlockadeLabs-SDK-Unity/Editor/BlockadeLabsSDK.Editor.asmdef)
+Assembly with name 'BlockadeLabsSDK.Runtime' already exists (Assets/BlockadeLabs-SDK-Unity/BlockadeLabsSDK.Runtime.asmdef)
+Assembly with name 'BlockadeLabsSDK.Runtime' already exists (Assets/Blockade Lab/BlockadeLabs-SDK-Unity/BlockadeLabsSDK.Runtime.asmdef)
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  0.417 seconds
+Assembly with name 'BlockadeLabsSDK.Tests' already exists (Assets/Blockade Lab/BlockadeLabs-SDK-Unity/Tests/BlockadeLabsSDK.Tests.asmdef)
+Assembly with name 'BlockadeLabsSDK.Tests' already exists (Assets/BlockadeLabs-SDK-Unity/Tests/BlockadeLabsSDK.Tests.asmdef)
+Assembly with name 'BlockadeLabsSDK.Editor' already exists (Assets/BlockadeLabs-SDK-Unity/Editor/BlockadeLabsSDK.Editor.asmdef)
+Assembly with name 'BlockadeLabsSDK.Editor' already exists (Assets/Blockade Lab/BlockadeLabs-SDK-Unity/Editor/BlockadeLabsSDK.Editor.asmdef)
+Assembly with name 'BlockadeLabsSDK.Runtime' already exists (Assets/BlockadeLabs-SDK-Unity/BlockadeLabsSDK.Runtime.asmdef)
+Assembly with name 'BlockadeLabsSDK.Runtime' already exists (Assets/Blockade Lab/BlockadeLabs-SDK-Unity/BlockadeLabsSDK.Runtime.asmdef)
+Refreshing native plugins compatible for Editor in 0.60 ms, found 3 plugins.
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Native extension for Android target not found
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Assembly with name 'BlockadeLabsSDK.Tests' already exists (Assets/Blockade Lab/BlockadeLabs-SDK-Unity/Tests/BlockadeLabsSDK.Tests.asmdef)
+Assembly with name 'BlockadeLabsSDK.Tests' already exists (Assets/BlockadeLabs-SDK-Unity/Tests/BlockadeLabsSDK.Tests.asmdef)
+Assembly with name 'BlockadeLabsSDK.Editor' already exists (Assets/BlockadeLabs-SDK-Unity/Editor/BlockadeLabsSDK.Editor.asmdef)
+Assembly with name 'BlockadeLabsSDK.Editor' already exists (Assets/Blockade Lab/BlockadeLabs-SDK-Unity/Editor/BlockadeLabsSDK.Editor.asmdef)
+Assembly with name 'BlockadeLabsSDK.Runtime' already exists (Assets/BlockadeLabs-SDK-Unity/BlockadeLabsSDK.Runtime.asmdef)
+Assembly with name 'BlockadeLabsSDK.Runtime' already exists (Assets/Blockade Lab/BlockadeLabs-SDK-Unity/BlockadeLabsSDK.Runtime.asmdef)
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.346 seconds
+Domain Reload Profiling: 764ms
+	BeginReloadAssembly (126ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (4ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (28ms)
+	RebuildCommonClasses (22ms)
+	RebuildNativeTypeToScriptingClass (7ms)
+	initialDomainReloadingComplete (19ms)
+	LoadAllAssembliesAndSetupDomain (242ms)
+		LoadAssemblies (205ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (104ms)
+			TypeCache.Refresh (9ms)
+				TypeCache.ScanAssembly (3ms)
+			BuildScriptInfoCaches (88ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (347ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (273ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (8ms)
+			SetLoadedEditorAssemblies (2ms)
+			BeforeProcessingInitializeOnLoad (49ms)
+			ProcessInitializeOnLoadAttributes (197ms)
+			ProcessInitializeOnLoadMethodAttributes (15ms)
+			AfterProcessingInitializeOnLoad (3ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (5ms)
+Refreshing native plugins compatible for Editor in 1.33 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 17 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 4000 unused Assets / (2.1 MB). Loaded Objects now: 4520.
+Memory consumption went from 94.8 MB to 92.7 MB.
+Total: 7.209700 ms (FindLiveObjects: 0.410000 ms CreateObjectMapping: 0.333900 ms MarkObjects: 5.024100 ms  DeleteObjects: 1.440400 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+Assembly with name 'BlockadeLabsSDK.Tests' already exists (Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/Tests/BlockadeLabsSDK.Tests.asmdef)
+Assembly with name 'BlockadeLabsSDK.Tests' already exists (Assets/BlockadeLabs-SDK-Unity/Tests/BlockadeLabsSDK.Tests.asmdef)
+Assembly with name 'BlockadeLabsSDK.Tests' already exists (Assets/Blockade Lab/BlockadeLabs-SDK-Unity/Tests/BlockadeLabsSDK.Tests.asmdef)
+Assembly with name 'BlockadeLabsSDK.Tests' already exists (Assets/BlockadeLabs-SDK-Unity/Tests/BlockadeLabsSDK.Tests.asmdef)
+Assembly with name 'BlockadeLabsSDK.Runtime' already exists (Assets/Blockade Lab/BlockadeLabs-SDK-Unity/BlockadeLabsSDK.Runtime.asmdef)
+Assembly with name 'BlockadeLabsSDK.Runtime' already exists (Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/BlockadeLabsSDK.Runtime.asmdef)
+Assembly with name 'BlockadeLabsSDK.Editor' already exists (Assets/BlockadeLabs-SDK-Unity/Editor/BlockadeLabsSDK.Editor.asmdef)
+Assembly with name 'BlockadeLabsSDK.Editor' already exists (Assets/Blockade Lab/BlockadeLabs-SDK-Unity/Editor/BlockadeLabsSDK.Editor.asmdef)
+Assembly with name 'BlockadeLabsSDK.Editor' already exists (Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/Editor/BlockadeLabsSDK.Editor.asmdef)
+Assembly with name 'BlockadeLabsSDK.Editor' already exists (Assets/Blockade Lab/BlockadeLabs-SDK-Unity/Editor/BlockadeLabsSDK.Editor.asmdef)
+Assembly with name 'BlockadeLabsSDK.Runtime' already exists (Assets/BlockadeLabs-SDK-Unity/BlockadeLabsSDK.Runtime.asmdef)
+Assembly with name 'BlockadeLabsSDK.Runtime' already exists (Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/BlockadeLabsSDK.Runtime.asmdef)
+Assembly with name 'BlockadeLabsSDK.Tests' already exists (Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/Tests/BlockadeLabsSDK.Tests.asmdef)
+Assembly with name 'BlockadeLabsSDK.Tests' already exists (Assets/BlockadeLabs-SDK-Unity/Tests/BlockadeLabsSDK.Tests.asmdef)
+Assembly with name 'BlockadeLabsSDK.Tests' already exists (Assets/Blockade Lab/BlockadeLabs-SDK-Unity/Tests/BlockadeLabsSDK.Tests.asmdef)
+Assembly with name 'BlockadeLabsSDK.Tests' already exists (Assets/BlockadeLabs-SDK-Unity/Tests/BlockadeLabsSDK.Tests.asmdef)
+Assembly with name 'BlockadeLabsSDK.Runtime' already exists (Assets/Blockade Lab/BlockadeLabs-SDK-Unity/BlockadeLabsSDK.Runtime.asmdef)
+Assembly with name 'BlockadeLabsSDK.Runtime' already exists (Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/BlockadeLabsSDK.Runtime.asmdef)
+Assembly with name 'BlockadeLabsSDK.Editor' already exists (Assets/BlockadeLabs-SDK-Unity/Editor/BlockadeLabsSDK.Editor.asmdef)
+Assembly with name 'BlockadeLabsSDK.Editor' already exists (Assets/Blockade Lab/BlockadeLabs-SDK-Unity/Editor/BlockadeLabsSDK.Editor.asmdef)
+Assembly with name 'BlockadeLabsSDK.Editor' already exists (Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/Editor/BlockadeLabsSDK.Editor.asmdef)
+Assembly with name 'BlockadeLabsSDK.Editor' already exists (Assets/Blockade Lab/BlockadeLabs-SDK-Unity/Editor/BlockadeLabsSDK.Editor.asmdef)
+Assembly with name 'BlockadeLabsSDK.Runtime' already exists (Assets/BlockadeLabs-SDK-Unity/BlockadeLabsSDK.Runtime.asmdef)
+Assembly with name 'BlockadeLabsSDK.Runtime' already exists (Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/BlockadeLabsSDK.Runtime.asmdef)
+Begin MonoManager ReloadAssembly
+Symbol file LoadedFromMemory is not a mono symbol file
+- Loaded All Assemblies, in  0.412 seconds
+Assembly with name 'BlockadeLabsSDK.Tests' already exists (Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/Tests/BlockadeLabsSDK.Tests.asmdef)
+Assembly with name 'BlockadeLabsSDK.Tests' already exists (Assets/BlockadeLabs-SDK-Unity/Tests/BlockadeLabsSDK.Tests.asmdef)
+Assembly with name 'BlockadeLabsSDK.Tests' already exists (Assets/Blockade Lab/BlockadeLabs-SDK-Unity/Tests/BlockadeLabsSDK.Tests.asmdef)
+Assembly with name 'BlockadeLabsSDK.Tests' already exists (Assets/BlockadeLabs-SDK-Unity/Tests/BlockadeLabsSDK.Tests.asmdef)
+Assembly with name 'BlockadeLabsSDK.Runtime' already exists (Assets/Blockade Lab/BlockadeLabs-SDK-Unity/BlockadeLabsSDK.Runtime.asmdef)
+Assembly with name 'BlockadeLabsSDK.Runtime' already exists (Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/BlockadeLabsSDK.Runtime.asmdef)
+Assembly with name 'BlockadeLabsSDK.Editor' already exists (Assets/BlockadeLabs-SDK-Unity/Editor/BlockadeLabsSDK.Editor.asmdef)
+Assembly with name 'BlockadeLabsSDK.Editor' already exists (Assets/Blockade Lab/BlockadeLabs-SDK-Unity/Editor/BlockadeLabsSDK.Editor.asmdef)
+Assembly with name 'BlockadeLabsSDK.Editor' already exists (Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/Editor/BlockadeLabsSDK.Editor.asmdef)
+Assembly with name 'BlockadeLabsSDK.Editor' already exists (Assets/Blockade Lab/BlockadeLabs-SDK-Unity/Editor/BlockadeLabsSDK.Editor.asmdef)
+Assembly with name 'BlockadeLabsSDK.Runtime' already exists (Assets/BlockadeLabs-SDK-Unity/BlockadeLabsSDK.Runtime.asmdef)
+Assembly with name 'BlockadeLabsSDK.Runtime' already exists (Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/BlockadeLabsSDK.Runtime.asmdef)
+Refreshing native plugins compatible for Editor in 0.70 ms, found 3 plugins.
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Assertion failed on expression: 'pred(*previous, *i)'
+Native extension for Android target not found
+Native extension for UWP target not found
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Assembly with name 'BlockadeLabsSDK.Tests' already exists (Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/Tests/BlockadeLabsSDK.Tests.asmdef)
+Assembly with name 'BlockadeLabsSDK.Tests' already exists (Assets/BlockadeLabs-SDK-Unity/Tests/BlockadeLabsSDK.Tests.asmdef)
+Assembly with name 'BlockadeLabsSDK.Tests' already exists (Assets/Blockade Lab/BlockadeLabs-SDK-Unity/Tests/BlockadeLabsSDK.Tests.asmdef)
+Assembly with name 'BlockadeLabsSDK.Tests' already exists (Assets/BlockadeLabs-SDK-Unity/Tests/BlockadeLabsSDK.Tests.asmdef)
+Assembly with name 'BlockadeLabsSDK.Runtime' already exists (Assets/Blockade Lab/BlockadeLabs-SDK-Unity/BlockadeLabsSDK.Runtime.asmdef)
+Assembly with name 'BlockadeLabsSDK.Runtime' already exists (Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/BlockadeLabsSDK.Runtime.asmdef)
+Assembly with name 'BlockadeLabsSDK.Editor' already exists (Assets/BlockadeLabs-SDK-Unity/Editor/BlockadeLabsSDK.Editor.asmdef)
+Assembly with name 'BlockadeLabsSDK.Editor' already exists (Assets/Blockade Lab/BlockadeLabs-SDK-Unity/Editor/BlockadeLabsSDK.Editor.asmdef)
+Assembly with name 'BlockadeLabsSDK.Editor' already exists (Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/Editor/BlockadeLabsSDK.Editor.asmdef)
+Assembly with name 'BlockadeLabsSDK.Editor' already exists (Assets/Blockade Lab/BlockadeLabs-SDK-Unity/Editor/BlockadeLabsSDK.Editor.asmdef)
+Assembly with name 'BlockadeLabsSDK.Runtime' already exists (Assets/BlockadeLabs-SDK-Unity/BlockadeLabsSDK.Runtime.asmdef)
+Assembly with name 'BlockadeLabsSDK.Runtime' already exists (Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/BlockadeLabsSDK.Runtime.asmdef)
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.343 seconds
+Domain Reload Profiling: 755ms
+	BeginReloadAssembly (123ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (3ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (24ms)
+	RebuildCommonClasses (22ms)
+	RebuildNativeTypeToScriptingClass (7ms)
+	initialDomainReloadingComplete (20ms)
+	LoadAllAssembliesAndSetupDomain (240ms)
+		LoadAssemblies (203ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (105ms)
+			TypeCache.Refresh (10ms)
+				TypeCache.ScanAssembly (3ms)
+			BuildScriptInfoCaches (88ms)
+			ResolveRequiredComponents (3ms)
+	FinalizeReload (343ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (271ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (8ms)
+			SetLoadedEditorAssemblies (2ms)
+			BeforeProcessingInitializeOnLoad (49ms)
+			ProcessInitializeOnLoadAttributes (194ms)
+			ProcessInitializeOnLoadMethodAttributes (14ms)
+			AfterProcessingInitializeOnLoad (4ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (5ms)
+Refreshing native plugins compatible for Editor in 1.19 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 17 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 4000 unused Assets / (1.9 MB). Loaded Objects now: 4521.
+Memory consumption went from 94.8 MB to 92.9 MB.
+Total: 5.807800 ms (FindLiveObjects: 0.385300 ms CreateObjectMapping: 0.249500 ms MarkObjects: 3.867900 ms  DeleteObjects: 1.303900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time since last request: 114.179606 seconds.
+  path: Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/Prefabs
+  artifactKey: Guid(6d648b699e625f149951fb85114bd5c8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/Prefabs using Guid(6d648b699e625f149951fb85114bd5c8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '040c2336d3ac522dcdc501d34585a989') in 0.0022795 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 1.864761 seconds.
+  path: Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/Prefabs/History Item.prefab
+  artifactKey: Guid(5b788d465101b0d4c986e2d8133b18cb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/Prefabs/History Item.prefab using Guid(5b788d465101b0d4c986e2d8133b18cb) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ab71bee3c3740a7933ee73067acff8ff') in 0.0625182 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 138
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000012 seconds.
+  path: Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/Prefabs/Style Picker Panel.prefab
+  artifactKey: Guid(b1df9709c1db2074aadaa85f60bd0ec8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/Prefabs/Style Picker Panel.prefab using Guid(b1df9709c1db2074aadaa85f60bd0ec8) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8db14b05463d73ff95218a185ac457f6') in 0.0257393 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 238
+
+========================================================================
+Received Import Request.
+  Time since last request: 7.184607 seconds.
+  path: Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/SkyboxTextures
+  artifactKey: Guid(88c2968bb06bbe14bbc7b5f456ee9d25) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/SkyboxTextures using Guid(88c2968bb06bbe14bbc7b5f456ee9d25) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ba98442b126bf3e1f867b1bc1052a598') in 0.0003717 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.033579 seconds.
+  path: Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/SkyboxTextures/default_skybox_texture.png
+  artifactKey: Guid(5a127fdf38c688e438b8687fb85a0c6e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/SkyboxTextures/default_skybox_texture.png using Guid(5a127fdf38c688e438b8687fb85a0c6e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'abe0078174f308e39a2e28709a47d9da') in 0.103253 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 20.031278 seconds.
+  path: Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/SkyboxTextures/Materials
+  artifactKey: Guid(89e9c48c660336744802b9bb24a007a3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/SkyboxTextures/Materials using Guid(89e9c48c660336744802b9bb24a007a3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cea54c6ac13545a943ed7ff509416208') in 0.0004367 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.068088 seconds.
+  path: Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/SkyboxTextures/Materials/default_skybox_texture.mat
+  artifactKey: Guid(c3bbd7909465d1a49b2cbc7eed762f15) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/SkyboxTextures/Materials/default_skybox_texture.mat using Guid(c3bbd7909465d1a49b2cbc7eed762f15) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8ec77119a1c4f4b345d02c910fad959d') in 0.0810186 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+========================================================================
+Received Import Request.
+  Time since last request: 21.565610 seconds.
+  path: Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/Materials
+  artifactKey: Guid(10bc36b085db9684298ddc31d6029a46) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/Materials using Guid(10bc36b085db9684298ddc31d6029a46) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'e6d71db11ca0dfa6d351757401e6d052') in 0.0004229 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.072613 seconds.
+  path: Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/Materials/Metallic.mat
+  artifactKey: Guid(d8022719f59796e488cf3a186cb6a708) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/Materials/Metallic.mat using Guid(d8022719f59796e488cf3a186cb6a708) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ff5043fbe074fad479c35d36f0b763ed') in 0.1167393 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000015 seconds.
+  path: Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/Materials/Smooth.mat
+  artifactKey: Guid(7bd141f82e08a364297a57eff3c8cd59) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/Materials/Smooth.mat using Guid(7bd141f82e08a364297a57eff3c8cd59) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'ba60827fb303065b3e1f61eaacfcfa3b') in 0.0112787 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/Materials/Smooth URP.mat
+  artifactKey: Guid(dc52ce38d8159cf40b10e3fe4ff52850) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/Materials/Smooth URP.mat using Guid(dc52ce38d8159cf40b10e3fe4ff52850) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '2f8e6fa6fadbcd083694759362c0a557') in 0.0062029 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/Materials/Metallic URP.mat
+  artifactKey: Guid(8bb7c7324ab660443a94f630781c80f3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/Materials/Metallic URP.mat using Guid(8bb7c7324ab660443a94f630781c80f3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1f76042e8a0b6ef8b700f374e415fe2d') in 0.0045473 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/Materials/Reflective.mat
+  artifactKey: Guid(1f7da3afa71f79746b155cce8adc3814) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/Materials/Reflective.mat using Guid(1f7da3afa71f79746b155cce8adc3814) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '561846b6b70204d7744bd7d1f1fb06ff') in 0.0129142 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000014 seconds.
+  path: Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/Materials/Reflective HDRP.mat
+  artifactKey: Guid(2b2e91de1bec1364da5c8b0af7cc8691) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/Materials/Reflective HDRP.mat using Guid(2b2e91de1bec1364da5c8b0af7cc8691) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '414cff01d77d66600a0d025696c62ede') in 0.0046412 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000042 seconds.
+  path: Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/Materials/Smooth HDRP.mat
+  artifactKey: Guid(37854c30487dd13468473b6dc7c69a32) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/Materials/Smooth HDRP.mat using Guid(37854c30487dd13468473b6dc7c69a32) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '913c6c2b6692246e3797c227e78fca81') in 0.0051565 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000016 seconds.
+  path: Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/Materials/Reflective URP.mat
+  artifactKey: Guid(0a8b2d771cc014140aafed9ddca5f4e3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/Materials/Reflective URP.mat using Guid(0a8b2d771cc014140aafed9ddca5f4e3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '1b915557547e667cbe955f650b44c6c9') in 0.0050681 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/Materials/Skybox Depth Shader Graph Material.mat
+  artifactKey: Guid(4bbccf70dd877774a9e2158f062b91ff) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Sky Boxes/Blockade Lab/BlockadeLabs-SDK-Unity/Materials/Skybox Depth Shader Graph Material.mat using Guid(4bbccf70dd877774a9e2158f062b91ff) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '085ddee985576b2d772978354ade4734') in 0.0654362 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
+
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorkerClient::OnTransportError - code=2 error=End of file
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0
